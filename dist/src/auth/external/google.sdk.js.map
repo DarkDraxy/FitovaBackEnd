@@ -1,0 +1,1 @@
+{"version":3,"file":"google.sdk.js","sourceRoot":"","sources":["../../../../src/auth/external/google.sdk.ts"],"names":[],"mappings":";;;AAMa,QAAA,SAAS,GAAG;IACvB,KAAK,CAAC,MAAM,CAAC,OAIZ;QACC,OAAO;YACL,OAAO,EAAE,OAAO,CAAC,OAAO,IAAI,sBAAsB;YAClD,GAAG,EAAE,gBAAgB;YACrB,KAAK,EAAE,gBAAgB;SACxB,CAAC;IACJ,CAAC;CACF,CAAC"}

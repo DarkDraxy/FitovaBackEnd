@@ -1,0 +1,1 @@
+{"version":3,"file":"meta.sdk.js","sourceRoot":"","sources":["../../../../src/auth/external/meta.sdk.ts"],"names":[],"mappings":";;;AAMa,QAAA,OAAO,GAAG;IACrB,KAAK,CAAC,YAAY,CAAC,OAIlB;QACC,OAAO;YACL,WAAW,EAAE,OAAO,CAAC,WAAW,IAAI,wBAAwB;YAC5D,MAAM,EAAE,cAAc;YACtB,KAAK,EAAE,eAAe;SACvB,CAAC;IACJ,CAAC;CACF,CAAC"}
